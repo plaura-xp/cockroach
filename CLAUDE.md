@@ -146,3 +146,10 @@ The following repo-specific skills are available:
 * Focus on accuracy and efficiency.
 * Challenge my assumptions when needed.
 * Prioritize quality information and directness.
+
+# Plaura fork guidance
+
+This fork keeps its own rules in the root AGENTS.md. Claude Code does not read
+that file while a CLAUDE.md exists, so the import below loads it.
+
+@AGENTS.md
